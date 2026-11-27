@@ -1,5 +1,9 @@
 # LLM stations
 
+> Archivé le 27/11/2026. Les profils llama.cpp décrits ici et leurs modèles ont été retirés des
+> machines. Seuls restent servis Strata et DeepSeek ([gputier/StrataGP](https://github.com/gputier/StrataGP))
+> et l'embedder de [llm-station-embedder](https://github.com/gputier/llm-station-embedder).
+
 Self-hosted `llama.cpp` boxes serving local weights over HTTP, with no
 translation proxy in between. A Windows machine runs `llama-server`, a macOS
 laptop runs the client pointed at it, and a control script loads the right model
